@@ -50,6 +50,8 @@ support_quality_assurance_agent = Agent(
 # Tools, Guardrails and Memory
 from crewai_tools import ScrapeWebsiteTool
 
+import utils.transport
+import utils.session
 docs_scrape_tool = ScrapeWebsiteTool(
     website_url="https://namal.edu.pk/apply"
 )
